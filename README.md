@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=A-vrice&theme=2)](https://git-wrapped.com/profiles/A-vrice?theme=2)
+
 <!--
 **A-vrice/A-vrice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
